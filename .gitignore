@@ -1,0 +1,16 @@
+target/
+.mvn/
+*.jar
+*.war
+*.class
+
+frontend/node_modules/
+frontend/dist/
+
+.env
+uploads/
+*.log
+.DS_Store
+
+# Excluded per user request
+Student Management & Result Portal – Requirements Document.md
